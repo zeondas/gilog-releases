@@ -1,0 +1,11 @@
+{
+  "version": "0.165.0",
+  "notes": "기록 0.165.0 (build-203)",
+  "pub_date": "2026-12-05T18:52:23.349Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkRMWVN6TXNtY09OWUNQY0VqMWZSU0lGVFBUdlA4T3p4Q0Y1NUZrYXZQTjlYOUpxZitVSlRsZTU0WnlGa0FocStsOHJOYWNnY2w3M1c5dkJjMHNYVnpzUU5hQW9RcVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk2NzQzCWZpbGU6Z2lMb2dfMC4xNjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNjUuMApHL1JWc2t4WFpvZFFwS3FYQjFXVGVhQ3BEMzl1SkR3eHV4dFZrMWVISWxoRjN0VFlKd294L0c3SHBNSGtEeG1kUVNEOVBEamNQMkFqUXBrMmUrRFNDUT09Cg==",
+      "url": "https://zeondas.github.io/gilog-releases/giLog_0.165.0_x64-setup.exe"
+    }
+  }
+}
