@@ -1,0 +1,11 @@
+{
+  "version": "0.194.0",
+  "notes": "## 0.194.0 · 2026-12-13\n- 집행현황: • 엑셀을 가져올 때 \"줄\" 칸이 없는 파일은 걸러내요.\n- 탐색기: • 아무것도 고르지 않았을 때 내 PC와 홈을 윈도우 탐색기로 열 수 있어요.\n- 공통: • 설정 파일이 깨져 있으면 덮어쓰지 않고 알려 줘요.\n- 민원처리: • 연계기안에서 열리는 신문고 창들이 기록 브라우저 칸 위의 탭으로 보여요.\n## 0.193.0 · 2026-12-12\n- 민원처리: • [연계기안]을 누르기 전에 남아 있던 신문고 새 창을 모두 닫고 시작해요.\n- 민원처리: • 신문고 본문에서 위치를 찾아 한 곳일 때만 채우고, 등록 확인 창에서 확인해요.\n## 0.192.0 · 2026-12-11\n- 민원처리: • [연계기안]이 훨씬 빨리 끝나요.\n- 민원처리: • 연계기안이 끝까지 간 뒤에도 걸음별 시각이 기록 파일에 남아요.\n- 민원처리: • 신문고 목록의 \"결재상태\"가 \"발송\"이면 보냄으로 적어요.\n- 집행현황: • 엑셀·e호조 파일을 가져올 때 맞지 않는 파일을 더 정확히 가려내요.\n## 0.191.0 · 2026-12-11\n- 민원처리: • [연계기안]이 신문고의 \"임시저장되었습니다.\" 알림을 확인하고 상신 창으로 넘어가요.\n- 민원처리: • \"결재문서 발송에 성공했습니다.\" 알림을 확인한 뒤에만 \"보냄\"으로 바뀌어요.\n## 0.190.0 · 2026-12-11\n- 민원처리: • 신문고 목록에서 민원을 고를 때 정확히 하나만 골라요.\n- 민원처리: • [연계기안]이 답변 창의 본문 칸을 더 잘 찾아 글을 써요.\n- 민원처리: • 연계기안이 멈추면 기록 파일에 본문 칸 상황이 더 자세히 남아요.",
+  "pub_date": "2026-12-12T17:52:58.916Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkRMWVN6TXNtY09ab1F0Rk1TdnZxd0lHMS80L1p0eW1scEdIaWZFZHkzQWxmN1NGZm9tZW8wVjNMUUc4c0tMRUdmUDIvd1FOUEQzNjhSam9rSUFCOTVVOXF3bm9RcUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk3OTc4CWZpbGU6Z2lMb2dfMC4xOTQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOTQuMApBZWE1WFI0Z0VjT1o3Q3ZLelJ1aGFGalQzZ3IzbFRvZ0hpbCthN1NpdTFEdEFiaDdBdENYZmtiOEdCd0ZkaVRMYWhhdEs5dXdxeGxmdk51d0NQTGtBZz09Cg==",
+      "url": "https://zeondas.github.io/gilog-releases/giLog_0.194.0_x64-setup.exe"
+    }
+  }
+}
